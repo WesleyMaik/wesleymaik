@@ -128,6 +128,12 @@ My goal is to combine strong software engineering fundamentals with modern AI ca
   <img src="./profile/trophy.svg" />
 </div>
 
+### 🎉 GitHub Wrapped 2026
+
+<div align="center">
+  <img height="450" src="https://git-wrapped.com/api/github/wrapped-card?username=WesleyMaik&theme=0" />
+</div>
+
 ---
 
 ## 📫 Let's Connect
